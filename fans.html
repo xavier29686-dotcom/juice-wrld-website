@@ -1,0 +1,61 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>JUICE WRLD | Fan Zone</title>
+<style>
+body{margin:0;background:#090711;color:white;font-family:Arial}
+header{text-align:center;padding:30px;background:linear-gradient(120deg,#160b30,#452070)}
+h1{color:#d8a5ff;font-size:42px}
+nav{text-align:center;padding:18px;background:#21152e}
+a{color:#d8a5ff;text-decoration:none;margin:10px}
+main{max-width:750px;margin:auto;padding:30px}
+.box{background:#1b1426;padding:25px;border-radius:12px;margin:20px 0}
+input,textarea{width:100%;padding:13px;margin:10px 0;background:#100c19;color:white;border:1px solid #7136a3;border-radius:7px}
+button{background:#9333ea;color:white;padding:14px 25px;border:0;border-radius:7px;cursor:pointer}
+</style>
+</head>
+<body>
+<header><h1>999 FAN ZONE</h1><p>WELCOME TO THE JUICE WRLD COMMUNITY</p></header>
+<nav><a href="index.html">HOME</a><a href="songs.html">SONGS</a><a href="albums.html">ALBUMS</a><a href="player.html">PLAYER</a></nav>
+<main>
+<div class="box">
+<h2>WELCOME FANS</h2>
+<p>A place for fans to celebrate Juice WRLD's music, creativity and legacy.</p>
+<h2>999 FOREVER</h2>
+<p>Turn negative situations into positive ones. Keep moving forward.</p>
+</div>
+<div class="box">
+<h2>YOUR FAVOURITE SONG</h2>
+<p>What's your favourite Juice WRLD song?</p>
+<input id="song" placeholder="Enter your favourite song">
+<button onclick="vote()">SUBMIT</button>
+<p id="result"></p>
+</div>
+<div class="box">
+<h2>YOUR FAVOURITE ALBUM</h2>
+<select id="album">
+<option>Goodbye & Good Riddance</option>
+<option>Death Race for Love</option>
+<option>Legends Never Die</option>
+<option>Fighting Demons</option>
+<option>The Party Never Ends</option>
+</select>
+<button onclick="choose()">SUBMIT</button>
+<p id="albumResult"></p>
+</div>
+</main>
+<script>
+function vote(){
+let song=document.getElementById("song").value.trim();
+if(song)document.getElementById("result").textContent="Your favourite: "+song;
+else document.getElementById("result").textContent="Enter a song first!";
+}
+function choose(){
+document.getElementById("albumResult").textContent="Your favourite album: "+document.getElementById("album").value;
+}
+</script>
+</body>
+</html>
